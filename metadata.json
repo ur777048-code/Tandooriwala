@@ -1,0 +1,6 @@
+{
+  "name": "Tandooriwala - Ristorante & Artisanal Clay Tandoor",
+  "description": "Experience Tandooriwala: authentic clay tandoor specialties, freshly baked steaming naans, live BBQ, Awadhi dum biryanis, gourmet kathi rolls, succulent kebabs, Indo-Chinese woks, and rich slow-simmered curries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
