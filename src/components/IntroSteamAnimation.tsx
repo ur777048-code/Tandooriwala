@@ -201,7 +201,7 @@ export const IntroSteamAnimation: React.FC<IntroSteamAnimationProps> = ({ onComp
       {/* 1. Cinematic Overhead Flat Lay Background on Dark Slate Tabletop */}
       <div className="absolute inset-0 z-0">
         <img
-          src="/assets/images/hero_tandoori_flatlay_welcome_1793535210574.jpg"
+          src={`${import.meta.env.BASE_URL}assets/images/hero_tandoori_flatlay_welcome_1793535210574.jpg`}
           alt="Cinematic overhead flat lay of authentic Indian tandoori specialties on dark slate tabletop"
           className="w-full h-full object-cover object-right lg:object-center scale-102 transition-transform duration-1000 ease-out"
           referrerPolicy="no-referrer"

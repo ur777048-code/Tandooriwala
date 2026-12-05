@@ -12,6 +12,8 @@ export const CATEGORIES: { id: MenuItem['category'] | 'all'; label: string; coun
   { id: 'naan', label: 'Fresh Breads & Naan', count: 4, desc: 'Freshly slapped on red-hot tandoor walls with rich butter and herbs' },
 ];
 
+const BASE_URL = import.meta.env.BASE_URL;
+
 export const MENU_ITEMS: MenuItem[] = [
   // Tandoori Items
   {
@@ -27,7 +29,7 @@ export const MENU_ITEMS: MenuItem[] = [
     isVeg: false,
     spiceLevel: 'Medium',
     tag: 'Tandoor Signature',
-    image: '/assets/images/tandoori_platter_kebabs_1793531625479.jpg',
+    image: `${BASE_URL}assets/images/tandoori_platter_kebabs_1793531625479.jpg`,
     tandoorTemp: '900°F',
     cookTime: '22 mins',
     ingredients: ['Whole spring chicken', 'Hung yoghurt', 'Deggi mirch', 'Kasoori methi', 'Mustard oil']
@@ -45,7 +47,7 @@ export const MENU_ITEMS: MenuItem[] = [
     isVeg: true,
     spiceLevel: 'Medium',
     tag: 'Bestseller',
-    image: '/assets/images/tandoori_platter_kebabs_1793531625479.jpg',
+    image: `${BASE_URL}assets/images/tandoori_platter_kebabs_1793531625479.jpg`,
     tandoorTemp: '850°F',
     cookTime: '16 mins',
     ingredients: ['Fresh malai paneer', 'Bell peppers', 'Ajwain', 'Mustard oil', 'Lemon juice']
@@ -63,7 +65,7 @@ export const MENU_ITEMS: MenuItem[] = [
     isVeg: true,
     spiceLevel: 'Mild',
     tag: 'Chef Special',
-    image: '/assets/images/tandoori_platter_kebabs_1793531625479.jpg',
+    image: `${BASE_URL}assets/images/tandoori_platter_kebabs_1793531625479.jpg`,
     tandoorTemp: '820°F',
     cookTime: '18 mins',
     ingredients: ['Layered soya chaap', 'Fresh clotted cream', 'Cashew nut paste', 'Green cardamom']
@@ -80,7 +82,7 @@ export const MENU_ITEMS: MenuItem[] = [
     reviewsCount: 118,
     isVeg: true,
     spiceLevel: 'Medium',
-    image: '/assets/images/tandoori_platter_kebabs_1793531625479.jpg',
+    image: `${BASE_URL}assets/images/tandoori_platter_kebabs_1793531625479.jpg`,
     tandoorTemp: '800°F',
     cookTime: '15 mins',
     ingredients: ['Button mushrooms', 'Aged cheddar', 'Mint', 'Ginger', 'Chaat masala']
@@ -100,7 +102,7 @@ export const MENU_ITEMS: MenuItem[] = [
     isVeg: false,
     spiceLevel: 'Fiery Desi',
     tag: 'Chef Special',
-    image: '/assets/images/tandoori_platter_kebabs_1793531625479.jpg',
+    image: `${BASE_URL}assets/images/tandoori_platter_kebabs_1793531625479.jpg`,
     tandoorTemp: '950°F',
     cookTime: '24 mins',
     ingredients: ['Pasture-raised lamb', 'Raw papaya', 'Mace', 'Smoked ghee', 'Black peppercorn']
@@ -118,7 +120,7 @@ export const MENU_ITEMS: MenuItem[] = [
     isVeg: false,
     spiceLevel: 'Medium',
     tag: 'Bestseller',
-    image: '/assets/images/tandoori_platter_kebabs_1793531625479.jpg',
+    image: `${BASE_URL}assets/images/tandoori_platter_kebabs_1793531625479.jpg`,
     tandoorTemp: '750°F',
     cookTime: '20 mins',
     ingredients: ['Chicken wings', 'Applewood smoke', 'Tamarind reduction', 'Kashmiri chilli', 'Sesame']
@@ -136,7 +138,7 @@ export const MENU_ITEMS: MenuItem[] = [
     isVeg: false,
     spiceLevel: 'Medium',
     tag: 'Tandoor Signature',
-    image: '/assets/images/tandoori_platter_kebabs_1793531625479.jpg',
+    image: `${BASE_URL}assets/images/tandoori_platter_kebabs_1793531625479.jpg`,
     tandoorTemp: '900°F',
     cookTime: '28 mins',
     ingredients: ['Tandoori chicken', 'Lamb seekh', 'Lamb chop', 'Paneer tikka', 'Mint chutney', 'Lachha onion']
@@ -156,7 +158,7 @@ export const MENU_ITEMS: MenuItem[] = [
     isVeg: false,
     spiceLevel: 'Medium',
     tag: 'Slow Cooked',
-    image: '/assets/images/royal_dum_biryani_1793531625939.jpg',
+    image: `${BASE_URL}assets/images/royal_dum_biryani_1793531625939.jpg`,
     tandoorTemp: 'Dum 350°F',
     cookTime: 'Slow Dum 45m',
     ingredients: ['Aged basmati rice', 'Tender goat cuts', 'Kashmiri saffron', 'Fried birista', 'Burani raita']
@@ -174,7 +176,7 @@ export const MENU_ITEMS: MenuItem[] = [
     isVeg: false,
     spiceLevel: 'Mild',
     tag: 'Bestseller',
-    image: '/assets/images/royal_dum_biryani_1793531625939.jpg',
+    image: `${BASE_URL}assets/images/royal_dum_biryani_1793531625939.jpg`,
     tandoorTemp: 'Dum 350°F',
     cookTime: 'Slow Dum 40m',
     ingredients: ['Chicken on the bone', 'Kewra essence', 'Saffron milk', 'Long grain basmati', 'Mirchi ka salan']
@@ -191,7 +193,7 @@ export const MENU_ITEMS: MenuItem[] = [
     reviewsCount: 210,
     isVeg: true,
     spiceLevel: 'Mild',
-    image: '/assets/images/royal_dum_biryani_1793531625939.jpg',
+    image: `${BASE_URL}assets/images/royal_dum_biryani_1793531625939.jpg`,
     tandoorTemp: 'Dum 320°F',
     cookTime: 'Slow Dum 35m',
     ingredients: ['Paneer cubes', 'Garden beans', 'Cauliflower florets', 'Cashews', 'Saffron threads']
@@ -211,7 +213,7 @@ export const MENU_ITEMS: MenuItem[] = [
     isVeg: false,
     spiceLevel: 'Medium',
     tag: 'Bestseller',
-    image: '/assets/images/kathi_rolls_street_1793531626692.jpg',
+    image: `${BASE_URL}assets/images/kathi_rolls_street_1793531626692.jpg`,
     cookTime: '10 mins',
     ingredients: ['Handmade paratha', 'Egg layer', 'Smoked tikka', 'Pickled onions', 'Mint coriander relish']
   },
@@ -227,7 +229,7 @@ export const MENU_ITEMS: MenuItem[] = [
     reviewsCount: 220,
     isVeg: true,
     spiceLevel: 'Medium',
-    image: '/assets/images/kathi_rolls_street_1793531626692.jpg',
+    image: `${BASE_URL}assets/images/kathi_rolls_street_1793531626692.jpg`,
     cookTime: '10 mins',
     ingredients: ['Layered whole wheat paratha', 'Charred paneer', 'Bell peppers', 'Tangy spread']
   },
@@ -244,7 +246,7 @@ export const MENU_ITEMS: MenuItem[] = [
     isVeg: false,
     spiceLevel: 'Mild',
     tag: 'Chef Special',
-    image: '/assets/images/kathi_rolls_street_1793531626692.jpg',
+    image: `${BASE_URL}assets/images/kathi_rolls_street_1793531626692.jpg`,
     cookTime: '12 mins',
     ingredients: ['Roomali roti', 'Galouti kebab', 'Caramelized shallots', 'Coriander mint chutney']
   },
@@ -263,7 +265,7 @@ export const MENU_ITEMS: MenuItem[] = [
     isVeg: false,
     spiceLevel: 'Mild',
     tag: 'Chef Special',
-    image: '/assets/images/tandoori_platter_kebabs_1793531625479.jpg',
+    image: `${BASE_URL}assets/images/tandoori_platter_kebabs_1793531625479.jpg`,
     cookTime: '18 mins',
     ingredients: ['Finely minced mutton', 'Potli masala', 'Smoked butter', 'Raw papaya', 'Mace and nutmeg']
   },
@@ -279,7 +281,7 @@ export const MENU_ITEMS: MenuItem[] = [
     reviewsCount: 310,
     isVeg: false,
     spiceLevel: 'Mild',
-    image: '/assets/images/tandoori_platter_kebabs_1793531625479.jpg',
+    image: `${BASE_URL}assets/images/tandoori_platter_kebabs_1793531625479.jpg`,
     tandoorTemp: '880°F',
     cookTime: '15 mins',
     ingredients: ['Chicken mince', 'Fresh cream', 'Coriander root', 'White pepper', 'Egg white glaze']
@@ -297,7 +299,7 @@ export const MENU_ITEMS: MenuItem[] = [
     isVeg: true,
     spiceLevel: 'Mild',
     tag: 'Bestseller',
-    image: '/assets/images/tandoori_platter_kebabs_1793531625479.jpg',
+    image: `${BASE_URL}assets/images/tandoori_platter_kebabs_1793531625479.jpg`,
     cookTime: '14 mins',
     ingredients: ['Hung yoghurt', 'Paneer', 'Roasted cumin', 'Anardana', 'Green chillies']
   },
@@ -314,7 +316,7 @@ export const MENU_ITEMS: MenuItem[] = [
     isVeg: false,
     spiceLevel: 'Medium',
     tag: 'Tandoor Signature',
-    image: '/assets/images/tandoori_platter_kebabs_1793531625479.jpg',
+    image: `${BASE_URL}assets/images/tandoori_platter_kebabs_1793531625479.jpg`,
     tandoorTemp: '890°F',
     cookTime: '18 mins',
     ingredients: ['Mutton paste', 'Khoya', 'Saffron', 'Rose petal extract', 'Cardamom']
@@ -334,7 +336,7 @@ export const MENU_ITEMS: MenuItem[] = [
     isVeg: false,
     spiceLevel: 'Medium',
     tag: 'Bestseller',
-    image: '/assets/images/curry_butter_chicken_1793531626882.jpg',
+    image: `${BASE_URL}assets/images/curry_butter_chicken_1793531626882.jpg`,
     cookTime: 'Simmered 4 hours',
     ingredients: ['Tandoori chicken tikka', 'Ripe plum tomatoes', 'Cashew cream', 'Kasoori methi', 'Amul butter']
   },
@@ -351,7 +353,7 @@ export const MENU_ITEMS: MenuItem[] = [
     isVeg: true,
     spiceLevel: 'Mild',
     tag: 'Slow Cooked',
-    image: '/assets/images/curry_butter_chicken_1793531626882.jpg',
+    image: `${BASE_URL}assets/images/curry_butter_chicken_1793531626882.jpg`,
     cookTime: 'Slow Cooked 24h',
     ingredients: ['Whole black urad', 'Rajma beans', 'Charcoal embers', 'White butter', 'Ginger julienne']
   },
@@ -368,7 +370,7 @@ export const MENU_ITEMS: MenuItem[] = [
     isVeg: false,
     spiceLevel: 'Fiery Desi',
     tag: 'Chef Special',
-    image: '/assets/images/curry_butter_chicken_1793531626882.jpg',
+    image: `${BASE_URL}assets/images/curry_butter_chicken_1793531626882.jpg`,
     cookTime: 'Braised 3.5h',
     ingredients: ['Lamb shanks', 'Kashmiri dried chillies', 'Ratanjot root', 'Saunf powder', 'Sonth']
   },
@@ -384,7 +386,7 @@ export const MENU_ITEMS: MenuItem[] = [
     reviewsCount: 290,
     isVeg: true,
     spiceLevel: 'Medium',
-    image: '/assets/images/curry_butter_chicken_1793531626882.jpg',
+    image: `${BASE_URL}assets/images/curry_butter_chicken_1793531626882.jpg`,
     cookTime: 'Simmered 30 mins',
     ingredients: ['Malai paneer cubes & crumble', 'Crushed coriander', 'Onion-tomato masala', 'Cream']
   },
@@ -403,7 +405,7 @@ export const MENU_ITEMS: MenuItem[] = [
     isVeg: false,
     spiceLevel: 'Fiery Desi',
     tag: 'Wok Fired',
-    image: '/assets/images/tandoori_platter_kebabs_1793531625479.jpg',
+    image: `${BASE_URL}assets/images/tandoori_platter_kebabs_1793531625479.jpg`,
     cookTime: 'Wok tossed 8 mins',
     ingredients: ['Chicken thigh bites', 'Dark soy sauce', 'Fresh garlic', 'Green chillies', 'Spring scallions']
   },
@@ -420,7 +422,7 @@ export const MENU_ITEMS: MenuItem[] = [
     isVeg: true,
     spiceLevel: 'Medium',
     tag: 'Bestseller',
-    image: '/assets/images/kathi_rolls_street_1793531626692.jpg',
+    image: `${BASE_URL}assets/images/kathi_rolls_street_1793531626692.jpg`,
     cookTime: 'High wok flame 6 mins',
     ingredients: ['Wheat noodles', 'Crisp vegetables', 'Toasted sesame oil', 'White pepper', 'Sichuan scallions']
   },
@@ -437,7 +439,7 @@ export const MENU_ITEMS: MenuItem[] = [
     isVeg: true,
     spiceLevel: 'Medium',
     tag: 'Chef Special',
-    image: '/assets/images/tandoori_platter_kebabs_1793531625479.jpg',
+    image: `${BASE_URL}assets/images/tandoori_platter_kebabs_1793531625479.jpg`,
     cookTime: 'Flash fry 8 mins',
     ingredients: ['Lotus stem chips', 'Wild forest honey', 'Roasted sesame seeds', 'Garlic crisps', 'Chilli flakes']
   },
@@ -456,7 +458,7 @@ export const MENU_ITEMS: MenuItem[] = [
     isVeg: true,
     spiceLevel: 'Mild',
     tag: 'Tandoor Signature',
-    image: '/assets/images/hero_steaming_naan_tandoor_1793531625009.jpg',
+    image: `${BASE_URL}assets/images/hero_steaming_naan_tandoor_1793531625009.jpg`,
     tandoorTemp: '900°F Clay Oven',
     cookTime: 'Baked in 55 secs',
     ingredients: ['Fermented leavened dough', 'Cultured desi ghee', 'Fresh minced garlic', 'Coriander', 'Nigella seeds']
@@ -474,7 +476,7 @@ export const MENU_ITEMS: MenuItem[] = [
     isVeg: true,
     spiceLevel: 'Medium',
     tag: 'Bestseller',
-    image: '/assets/images/hero_steaming_naan_tandoor_1793531625009.jpg',
+    image: `${BASE_URL}assets/images/hero_steaming_naan_tandoor_1793531625009.jpg`,
     tandoorTemp: '890°F Clay Oven',
     cookTime: 'Baked in 65 secs',
     ingredients: ['Mozzarella & sharp cheddar', 'Green chillies', 'Oregano rub', 'Ghee wash']
@@ -491,7 +493,7 @@ export const MENU_ITEMS: MenuItem[] = [
     reviewsCount: 310,
     isVeg: true,
     spiceLevel: 'Mild',
-    image: '/assets/images/hero_steaming_naan_tandoor_1793531625009.jpg',
+    image: `${BASE_URL}assets/images/hero_steaming_naan_tandoor_1793531625009.jpg`,
     tandoorTemp: '850°F Clay Oven',
     cookTime: 'Baked in 60 secs',
     ingredients: ['Pistachios', 'Almonds', 'Raisins', 'Grated coconut', 'Fennel seed powder']
@@ -508,7 +510,7 @@ export const MENU_ITEMS: MenuItem[] = [
     reviewsCount: 450,
     isVeg: true,
     spiceLevel: 'Mild',
-    image: '/assets/images/hero_steaming_naan_tandoor_1793531625009.jpg',
+    image: `${BASE_URL}assets/images/hero_steaming_naan_tandoor_1793531625009.jpg`,
     tandoorTemp: '860°F Clay Oven',
     cookTime: 'Baked in 70 secs',
     ingredients: ['Whole wheat flour', 'Pure desi ghee', 'Carom seeds (ajwain)']

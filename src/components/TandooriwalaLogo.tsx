@@ -263,7 +263,7 @@ export const TandooriwalaLogo: React.FC<TandooriwalaLogoProps> = ({
             <div className="flex items-center gap-4 py-2">
               <div className="px-3 py-1.5 rounded-xl bg-white border border-amber-300 shadow-md shrink-0">
                 <img
-                  src="/assets/aistudio/download_3ca6c4cf.jpg"
+                  src={`${import.meta.env.BASE_URL}assets/aistudio/download_3ca6c4cf.jpg`}
                   alt="Original Image Snippet"
                   className="h-10 w-auto object-contain"
                 />
